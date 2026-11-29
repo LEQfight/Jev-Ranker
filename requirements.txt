@@ -1,0 +1,2 @@
+torch>=2.4
+startlux-decide @ git+https://github.com/StartLuxLabs/StartLux-Decision.git@f081ff143392d19b4c0a428015daea14a07c1fa3
